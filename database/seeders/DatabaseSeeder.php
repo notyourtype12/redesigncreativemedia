@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\Models\Homepage;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -22,6 +23,13 @@ class DatabaseSeeder extends Seeder
             'name' => 'Admin',
             'email' => 'test@example.com',
             'password' => Hash::make('12345678')
+        ]);
+
+        Homepage::create([
+            'nama_perusahaan' => 'Creative Media',
+            'judul' => 'Perusahaan Digital Agency & IT Consultant di Surabaya',
+            'deskripsi' => 'Kami membantu bisnis berkembang melalui teknologi digital, pengembangan website, aplikasi, dan solusi IT yang inovatif.',
+            'gambar' => 'homepage/creativecrew.jpg'
         ]);
     }
 }

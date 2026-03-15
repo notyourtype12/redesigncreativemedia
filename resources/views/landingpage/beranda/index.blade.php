@@ -7,38 +7,46 @@
 <section id="hero" class="hero section light-background">
 
 <div class="container">
-
 <div class="row align-items-center">
 
 <!-- TEXT -->
 <div class="col-lg-6 hero-text">
 
 <h1 class="hero-title">
-Creative Media
+{{ $homepage->nama_perusahaan }}
 </h1>
 
-<p class="hero-subtitle fw-bold" style="color: black">
-Perusahaan Digital Agency & IT Consultant di Surabaya
+<p class="hero-subtitle fw-bold" style="color:black">
+{{ $homepage->judul }}
 </p>
 
-<p class="hero-desc" style="color: black" >
-Kami membantu bisnis berkembang melalui teknologi digital, pengembangan website,
-aplikasi, dan solusi IT yang inovatif.
+<p class="hero-desc" style="color:black">
+{{ $homepage->deskripsi }}
 </p>
-
 
 </div>
 
-<!-- IMAGE -->
+<!-- IMAGE CAROUSEL -->
 <div class="col-lg-6 text-center">
 
-<img src="{{ asset('landingpage/img/creativecrew.jpg') }}"
-class="hero-img">
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+<div class="carousel-inner">
+
+@foreach($heroImages as $key => $img)
+<div class="carousel-item {{ $key == 0 ? 'active' : '' }}">
+<img src="{{ asset('storage/'.$img->gambar) }}"
+class="d-block w-100 hero-img">
+</div>
+@endforeach
 
 </div>
 
 </div>
 
+</div>
+
+</div>
 </div>
 
 </section>

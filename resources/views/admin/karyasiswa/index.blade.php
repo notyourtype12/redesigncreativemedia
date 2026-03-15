@@ -184,6 +184,9 @@
                                class="form-control"
                                name="image"
                                accept="image/*">
+                               <small class="text-danger">
+        Maksimal ukuran foto 2 MB (jpg, jpeg, png)
+    </small>
                     </div>
                     <div id="previewGambar" style="display:none; margin-top:10px;">
                         <img id="gambarLama" src="" width="120" class="img-thumbnail">

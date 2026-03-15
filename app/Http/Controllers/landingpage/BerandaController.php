@@ -12,6 +12,8 @@ use App\Models\Services;
 use App\Models\KaryaSiswa;
 use App\Models\Contact;
 use App\Models\Testimoni;
+use App\Models\Heroimages;
+Use App\Models\Homepage;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 
@@ -28,7 +30,9 @@ class BerandaController extends Controller
         $teams = Teams::all();
         $bidang = Study::orderBy('nama_bidang','asc')->get();
         $layanan = Services::orderBy('layanan','asc')->get();
-        return view('landingpage.beranda.index', compact('partners','artikels','teams','bidang','layanan'));
+        $homepage = Homepage::first();
+        $heroImages = Heroimages::all();
+        return view('landingpage.beranda.index', compact('partners','artikels','teams','bidang','layanan','homepage','heroImages'));
     }
 
     public function bidangDetail($slug)

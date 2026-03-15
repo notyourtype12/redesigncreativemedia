@@ -17,7 +17,7 @@ return new class extends Migration
             $table->text('detail');
             $table->text('deskripsi');
             $table->string('slug')->unique();
-            $table->string('icon', 20);
+            $table->string('icon', 50);
             $table->timestamps();
              
         });

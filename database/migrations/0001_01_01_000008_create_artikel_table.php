@@ -16,7 +16,7 @@ return new class extends Migration
             $table->id();
             $table->string('judul',255);
             $table->text('deskripsi')->nullable();
-            $table->string('slug')->unique();
+            // $table->string('slug')->unique();
             $table->timestamps();
 
         });

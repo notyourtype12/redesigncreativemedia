@@ -167,6 +167,9 @@
                     <div class="mb-3">
                         <label class="form-label">Foto</label>
                         <input type="file" class="form-control" name="image" accept="image/*">
+                        <small class="text-danger">
+        Maksimal ukuran foto 2 MB (jpg, jpeg, png)
+    </small>
                     </div>
                     <button class="btn btn-primary">
                         Simpan

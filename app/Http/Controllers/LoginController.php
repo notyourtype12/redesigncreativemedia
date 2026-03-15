@@ -22,7 +22,7 @@ class LoginController extends Controller
         if (Auth::attempt($credentials)) {
             $request->session()->regenerate();
 
-            return redirect()->intended('admin/beranda')
+            return redirect()->intended('admin/homepage')
                 ->with('success', 'Login berhasil');
         }
 

@@ -40,7 +40,13 @@ Route::post('/testimoni/store',[BerandaController::class,'addtestimoni'])->name(
 // ADMIN AREA
 Route::prefix('admin')->group(function () {
 
-    Route::get('/beranda', [HomepageController::class, 'index'])->name('admin.homepage');
+    Route::get('/homepage',[HomepageController::class,'index'])->name('homepage.index');
+
+    Route::put('/homepage/update',[HomepageController::class,'update'])->name('homepage.update');
+
+    Route::post('/homepage/upload',[HomepageController::class,'upload'])->name('homepage.upload');
+
+    Route::delete('/homepage/image/{id}',[HomepageController::class,'deleteImage'])->name('homepage.deleteImage');
 
 
     // TEAMS

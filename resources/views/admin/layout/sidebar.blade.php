@@ -3,7 +3,7 @@
 
     <!-- Logo besar -->
     <div class="sidebar-brand normal-logo">
-      <a href="{{ url('/admin/dashboard') }}">
+      <a href="{{ url('/admin/homepage') }}">
         <img src="{{ asset('img/kecilx7.png') }}" alt="Logo Kecil" style="height:50px; margin-left:5px; margin-top:15px;">
       </a>
     </div>
@@ -14,7 +14,7 @@
     </div>
 
     <ul class="sidebar-menu" style="margin-top: 10px;">
-      <li><a href="{{ url('/admin/dashboard') }}" class="nav-link"><i class="fas fa-home"></i><span>Beranda</span></a></li>
+      <li><a href="{{ url('/admin/homepage') }}" class="nav-link"><i class="fas fa-home"></i><span>Beranda</span></a></li>
       <li><a class="nav-link" href="{{ url('/admin/bidangstudi') }}"><i class="fas fa-graduation-cap"></i><span>Bidang Studi</span></a></li>
       <li><a class="nav-link" href="{{ url('admin/karyasiswa') }}"><i class="fas fa-paint-brush"></i><span>Karya Siswa</span></a></li>
       <li><a class="nav-link" href="{{ url('admin/artikel') }}"><i class="fas fa-newspaper"></i><span>Artikel</span></a></li>
